@@ -13,4 +13,5 @@ testts
 ## Testing
 Tests are located in `test/**` and are powered by [ava](https://github.com/sindresorhus/ava)
 - `npm install` to ensure devDeps are installed
-- `npm test` to run test suite
+- `npm test` runs lint checks before starting the AVA test suite.
+- `npm run lint` runs only the lint checks.
